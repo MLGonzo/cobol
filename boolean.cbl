@@ -4,7 +4,7 @@
        working-storage section.
        01 flag pic 9(1) comp-5 value 0.
            88 is-true value 1.
-           88 is-false value 0 *.
+           88 is-false value 0.
 
        01 other-flag pic 9(1) comp-5 value 0.
            88 is-true value 1.
